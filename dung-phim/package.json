@@ -1,0 +1,13 @@
+{
+  "name": "series-dau-tu",
+  "private": true,
+  "scripts": {
+    "build": "esbuild main.js --bundle --outfile=v1.out.js",
+    "render": "npm run build && bash full.sh v1"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^6.0.2",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

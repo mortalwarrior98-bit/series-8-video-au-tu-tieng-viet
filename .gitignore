@@ -1,0 +1,20 @@
+# thư viện cài đặt
+node_modules/
+.venv/
+venv/
+__pycache__/
+# khóa, mật khẩu
+.env
+.env.*
+*.pem
+*.key
+# sản phẩm dựng ra, tạo lại được từ mã nguồn
+*.mp4
+*.mp3
+*.wav
+*.log
+*.out.js
+dung-phim/v1/
+dung-phim/cache/
+dung-phim/l.txt
+dung-phim/ck/
