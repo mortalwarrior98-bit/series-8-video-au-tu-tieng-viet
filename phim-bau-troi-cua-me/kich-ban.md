@@ -1,6 +1,6 @@
 # BẦU TRỜI CỦA MẸ
 
-Kịch bản phim hoạt hình ngắn, bản 1 (chờ duyệt)
+Kịch bản phim hoạt hình ngắn, bản 1, có lời thoại (đã thay bằng `kich-ban-ban-2-phim-cam.md`)
 
 - **Thời lượng:** khoảng 6 phút 30 giây, khung ngang 16:9
 - **Phong cách:** mực đen trên giấy ngà. Màu đỏ chỉ xuất hiện ở vết sẹo và đám cưới.
