@@ -40,7 +40,7 @@ Kịch bản bản 2: phim câm
 | 14 | Lãnh địa | Hai hàng đại bàng đeo kính đen. Ông trùm đội mũ, sẹo khuất trong bóng | Ảnh 1, 2 | Kèn kiểu mafia |
 | 15 | Quyết đấu | Hai bên lao vào nhau giữa bão | Ảnh 2, 6 | Trống, rít, gầm |
 | 16 | Chữ V | Mũ bay đi, lộ vết sẹo đỏ, khớp với hình trên vách. Gió giơ móng | Ảnh 1 | Nhạc tắt, tim đập |
-| 17 | Hôm đó | Trở lại hàm răng ở cảnh 6. **Nó khép lại.** Sói nằm che tuyết cho chim | Ảnh 4, 5 | Nhạc chính, rất khẽ |
+| 17 | Hôm đó | Trở lại hàm răng ở cảnh 6. **Nó khép lại.** Sói ngồi che tuyết cho chim | Ảnh 4, 5 | Nhạc chính, rất khẽ |
 | 18 | Hạ móng | Gió hạ móng, quay đi. Ông trùm sững sờ | Ảnh 1, 6 | Gió |
 | 19 | Xin lỗi | Ông trùm đi bộ trong tuyết, cúi đầu, dâng chiếc lông. Chim chạm vào ông | Ảnh 2, 6 | Đàn dây |
 | 20 | Đoàn rước | Đại bàng rợp trời, tưởng là tấn công. Hóa ra mang quà đỏ | Ảnh 2, 6 | Căng thẳng, rồi vui |
